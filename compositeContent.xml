@@ -2,12 +2,13 @@
 <?compositeMetadataRepository version='1.0.0'?>
 <repository name='wildj: Generalize Types with Wildcards' type='org.eclipse.equinox.internal.p2.metadata.repository.CompositeMetadataRepository' version='1.0.0'>
   <properties size='2'>
-    <property name='p2.timestamp' value='1796767964000'/>
+    <property name='p2.timestamp' value='1796772279000'/>
     <property name='p2.atomic.composite.loading' value='true'/>
   </properties>
-  <children size='3'>
+  <children size='4'>
     <child location='releases/1.0.0'/>
     <child location='releases/1.1.0'/>
     <child location='releases/1.1.1'/>
+    <child location='releases/1.1.2'/>
   </children>
 </repository>
